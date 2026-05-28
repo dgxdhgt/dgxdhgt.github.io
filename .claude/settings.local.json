@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import pdfminer; print\\('pdfminer FOUND'\\)\")",
+      "Bash(python -c \"import pdfminer; print\\('pdfminer FOUND'\\)\")",
+      "Bash(python3 -c \"import pypdf; print\\('pypdf FOUND'\\)\")",
+      "Bash(python -c \"import pypdf; print\\('pypdf FOUND'\\)\")",
+      "Bash(pdftotext *)",
+      "Bash(python3 -m pip install pypdf)",
+      "Bash(python3 *)",
+      "Bash(python *)",
+      "Read(//usr/**)",
+      "Read(//mingw64/**)",
+      "Read(//c/Users/yuxua/AppData/Local/Microsoft/WindowsApps/**)",
+      "Read(//c/Users/yuxua/AppData/Local/Programs/**)",
+      "Read(//c/Users/yuxua/anaconda3/**)",
+      "Read(//c/Users/yuxua/miniconda3/**)",
+      "Bash(ls /c/Program*/Python*/python*)",
+      "Bash(/c/Users/yuxua/AppData/Local/Microsoft/WindowsApps/python3.exe *)",
+      "Bash(cmd.exe *)",
+      "Bash(start *)",
+      "Bash(git --version)",
+      "Bash(git config *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
